@@ -88,7 +88,7 @@ The following entries are currently documented in the playlist.
 | 17 | Bambi Fansongs be like: Short Songs 15 | ogaitnaS nadroJ |
 | 18 | Joyunous - 10 Billion Notes | Lost Am |
 | 19 | UmbraphoboficatiophonomaniBLUECATophobia | Игровой Кот 2 |
-| 20 | Reference for Future E404C Visualizer (9.1B) | YalishannaZhou (TofpFL) |
+| 20 | FNF - Error 404 Cop1um (9.1B) | Haxepixel |
 | 21 | ??? | Lost Am |
 | 22 | Joyonous.mp4 (1440p 120FPS) | MegaByte Ollz |
 | 23 | Тупой Грифер OverChart | DendyGAmer Lines |
